@@ -1,0 +1,6 @@
+venv
+data/*.csv
+data/expedia-hotel-recommendations/*.csv
+__pycache__
+*.pyc
+.git
